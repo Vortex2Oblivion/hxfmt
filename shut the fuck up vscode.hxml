@@ -1,0 +1,6 @@
+--library hxcpp
+--library hxfmt
+--library cpphelpers
+--class-path test/src
+--cpp test/bin
+--main Main

@@ -1,0 +1,29 @@
+<xml>
+    <pragma once="true" />
+    <set name="hxfmt_include_folder" value="${haxelib:hxfmt}/external/include/" />
+    <set name="hxfmt_src_folder" value="${haxelib:hxfmt}/external/src" />
+
+    <files id="haxe">
+        <compilerflag value="-I${hxfmt_include_folder}" />
+    </files>
+
+    <files id="__main__">
+        <compilerflag value="-I${hxfmt_include_folder}" />
+    </files>s
+
+    <files id="fmt">
+        <compilerflag value="/utf-8" />
+        <compilerflag value="/experimental:module" />
+
+        <compilerflag value="-I${hxfmt_include_folder}" />
+        <file name="${hxfmt_src_folder}/format.cc" />
+        <file name="${hxfmt_src_folder}/os.cc" />
+    </files>
+
+    
+	<target id="haxe">
+		<files id="fmt" />
+	</target>
+
+
+</xml>
